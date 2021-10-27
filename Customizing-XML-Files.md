@@ -52,6 +52,9 @@ This mod is currently in Alpha, so this layout is subject to change
 
 ## ZoneJurisdiction.xml
 ![ZoneJurisdiction](https://i.imgur.com/S8kcKe9.png)
+
+[GTA 5 Zone Map](https://www.igta5.com/images/gtav-map-neighborhoods.jpg) use in conjunction with Zones.xml to map the display name to the internal name
+
 * AgencyInitials: ID from Agencies.xml
 * ZoneInternalGameName: Internal zone name given by rockstar (to see all possible use Zones.xml)
 * Priority: Agency with priority 0 for a zone with be considered the "Main Agency" in that zone (will show up on the UI next to the zone) increment by one for each agency spawn you add to the zone (ex LSSD-BC is the main agency in the Alamo Sea, however the LSSD agency can also spawn there)
