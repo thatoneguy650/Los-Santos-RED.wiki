@@ -4,7 +4,7 @@ This mod is currently in Alpha, so this layout is subject to change
 
 ## Agencies.xml
 
-### Agencies 
+### Agency
 ![Agencies.xml](https://i.imgur.com/fgIYkyG.png)
 * Classification: Type of Agency use "Police","Fire","EMS"
 * ColorString: Agency blip colors (if enabled). Can use any named .net color
