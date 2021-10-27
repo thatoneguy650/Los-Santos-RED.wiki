@@ -28,7 +28,7 @@ This mod is currently in Alpha, so this layout is subject to change
 
 ### SideArms
 ![SideArms](https://i.imgur.com/V2bF1qI.png)
-* ModelName: Model to spawn [List of Vanilla Models](https://wiki.gtanet.work/index.php?title=Weapons_Models)
+* ModelName: Model to spawn [List of Vanilla Models](https://wiki.gtanet.work/index.php?title=Weapons_Models) do NOT include the taser as it is given automatically
 * PossibleComponents: Unused, to be removed
 * Variation: Contains a tint (if applicable) and a list of WeaponComponents (can be blank to not have upgrades, component names come from Weapons.xml)
 
