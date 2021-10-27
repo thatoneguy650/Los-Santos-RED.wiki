@@ -1,4 +1,4 @@
-# How to Customize Options
+# How to Customize Agencies (Jurisdiction, Vehicles, Peds, and Weapons)
 
 This mod is currently in Alpha, so this layout is subject to change
 
