@@ -3,9 +3,9 @@
 This mod is currently in Alpha, so this layout is subject to change
 
 ## Agencies.xml
-![Agencies.xml](https://i.imgur.com/fgIYkyG.png)
 
-### Agencies Header
+### Agencies 
+![Agencies.xml](https://i.imgur.com/fgIYkyG.png)
 * Classification: Type of Agency use "Police","Fire","EMS"
 * ColorString: Agency blip colors (if enabled). Can use any named .net color
 * CanSpawnAnywhere: Can spawn at any location outside of any jurisdiction
@@ -18,34 +18,34 @@ This mod is currently in Alpha, so this layout is subject to change
 * SpawnLimit: Max number of units from this agency that can spawn (disabled)
 * SpawnsOnHighway: Used with CanSpawnAnywhere to simulate highway patrol spawns.
 
-![Personnel](https://i.imgur.com/rVl88wI.png)
 ### Personnel
-* ModelName: Model to spawn
+![Personnel](https://i.imgur.com/rVl88wI.png)
+* ModelName: Model to spawn [List of Vanilla Models](https://docs.fivem.net/docs/game-references/ped-models/)
 * AmbientSpawnChance: Chance to spawn when the player is not wanted
 * WantedSpawnChance: Chance to spawn when the player is wanted
 * MinWantedLevelSpawn: Min wanted level this ped can spawn at (min of 0, use 0 for ambient spawns)
 * MaxWantedLevelSpawn: Max wanted level this ped can spawn at (max of 5)
 
-![SideArms](https://i.imgur.com/V2bF1qI.png)
 ### SideArms
-* ModelName: Model to spawn
+![SideArms](https://i.imgur.com/V2bF1qI.png)
+* ModelName: Model to spawn [List of Vanilla Models](https://wiki.gtanet.work/index.php?title=Weapons_Models)
 * PossibleComponents: Unused, to be removed
 * Variation: Contains a tint (if applicable) and a list of WeaponComponents (can be blank to not have upgrades, component names come from Weapons.xml)
 
-![LongGuns](https://i.imgur.com/RQ3HyBC.png)
 ### LongGuns
-* ModelName: Model to spawn
+![LongGuns](https://i.imgur.com/RQ3HyBC.png)
+* ModelName: Model to spawn [List of Vanilla Models](https://wiki.gtanet.work/index.php?title=Weapons_Models)
 * PossibleComponents: Unused, to be removed
 * Variation: Contains a tint (if applicable) and a list of WeaponComponents (can be blank to not have upgrades, component names come from Weapons.xml)
 
-![Vehicles](https://i.imgur.com/vQifgfC.png)
 ### Vehicles
+![Vehicles](https://i.imgur.com/vQifgfC.png)
 * AmbientSpawnChance: Chance to spawn when the player is not wanted
 * MaxOccupants: Max number of peds to be spawned with the vehicle (must be less than the number of seats)
-* MaxWantedLevelSpawn:Max wanted level this vehicle can spawn at (max of 5)
+* MaxWantedLevelSpawn: Max wanted level this vehicle can spawn at (max of 5)
 * MinOccupants: Min number of peds to be spawned with the vehicle (can be 0 for empty vehicles)
 * MinWantedLevelSpawn: Min wanted level this vehicle can spawn at (min of 0, use 0 for ambient spawns)
-* ModelName: Model to spawn
+* ModelName: Model to spawn [List of Vanilla Models](https://wiki.gtanet.work/index.php?title=Vehicle_Models)
 * RequiredLiveries: List of liveries that this vehicle must spawn with (if blank a random livery is chosen)
 * RequiredPassengerModels: List of ped model names that MUST be spawned in this vehicle (will ignore other personnel settings)
 * WantedSpawnChance: Chance to spawn when the player is wanted
@@ -70,7 +70,7 @@ This mod is currently in Alpha, so this layout is subject to change
 
 ## Zones.xml
 ![Zones](https://i.imgur.com/Vzo7RHS.png)
-* ZoneInternalGameName: Internal zone name given by rockstar (to see all possible use Zones.xml)
+* ZoneInternalGameName: Internal zone name given by rockstar
 * DisplayName: Nice name to show in the UI
 * ZoneCounty: County this zone is in (for county jurisdiction)
 * State: State this zone is in (for license plates)
