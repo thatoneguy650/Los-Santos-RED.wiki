@@ -76,5 +76,6 @@ This mod is currently in Alpha, so this layout is subject to change
 * ZoneInternalGameName: Internal zone name given by rockstar
 * DisplayName: Nice name to show in the UI
 * ZoneCounty: County this zone is in (for county jurisdiction)
+* IsRestrictedDuringWanted: If true, the player will get a 4 star wanted level for trespassing in the area
 * State: State this zone is in (for license plates)
 
