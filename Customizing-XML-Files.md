@@ -1,5 +1,7 @@
 # How to Customize Options
 
+This mod is currently in Alpha, so this layout is subject to change
+
 ## Agencies.xml
 ![Agencies.xml](https://i.imgur.com/fgIYkyG.png)
 
