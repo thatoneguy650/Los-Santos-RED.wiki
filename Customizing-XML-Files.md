@@ -1,1 +1,75 @@
-You can customize them by 
+# How to Customize Options
+
+## Agencies.xml
+![Agencies.xml](https://i.imgur.com/fgIYkyG.png)
+
+### Agencies Header
+* Classification: Type of Agency use "Police","Fire","EMS"
+* ColorString: Agency blip colors (if enabled). Can use any named .net color
+* CanSpawnAnywhere: Can spawn at any location outside of any jurisdiction
+* ColorPrefix: Color code used by GTA to color text [options](https://wiki.gtanet.work/index.php?title=Fonts) 
+* FullName: Name that shows up on the UI
+* ID: Used as initials and to tie this file to all other files that depend on it (CountyJurisdictions & ZoneJurisdictions)
+* LicensePlatePrefix: What to prefix cars license plate with (can be left blank to do nothing)
+* MaxWantedLevelSpawn: Max wanted level this agency can spawn at (max of 5)
+* MinWantedLevelSpawn: Min wanted level this agency can spawn at (min of 0, use 0 for ambient spawns)
+* SpawnLimit: Max number of units from this agency that can spawn (disabled)
+* SpawnsOnHighway: Used with CanSpawnAnywhere to simulate highway patrol spawns.
+
+![Personnel](https://i.imgur.com/rVl88wI.png)
+### Personnel
+* ModelName: Model to spawn
+* AmbientSpawnChance: Chance to spawn when the player is not wanted
+* WantedSpawnChance: Chance to spawn when the player is wanted
+* MinWantedLevelSpawn: Min wanted level this ped can spawn at (min of 0, use 0 for ambient spawns)
+* MaxWantedLevelSpawn: Max wanted level this ped can spawn at (max of 5)
+
+![SideArms](https://i.imgur.com/V2bF1qI.png)
+### SideArms
+* ModelName: Model to spawn
+* PossibleComponents: Unused, to be removed
+* Variation: Contains a tint (if applicable) and a list of WeaponComponents (can be blank to not have upgrades, component names come from Weapons.xml)
+
+![LongGuns](https://i.imgur.com/RQ3HyBC.png)
+### LongGuns
+* ModelName: Model to spawn
+* PossibleComponents: Unused, to be removed
+* Variation: Contains a tint (if applicable) and a list of WeaponComponents (can be blank to not have upgrades, component names come from Weapons.xml)
+
+![Vehicles](https://i.imgur.com/vQifgfC.png)
+### Vehicles
+* AmbientSpawnChance: Chance to spawn when the player is not wanted
+* MaxOccupants: Max number of peds to be spawned with the vehicle (must be less than the number of seats)
+* MaxWantedLevelSpawn:Max wanted level this vehicle can spawn at (max of 5)
+* MinOccupants: Min number of peds to be spawned with the vehicle (can be 0 for empty vehicles)
+* MinWantedLevelSpawn: Min wanted level this vehicle can spawn at (min of 0, use 0 for ambient spawns)
+* ModelName: Model to spawn
+* RequiredLiveries: List of liveries that this vehicle must spawn with (if blank a random livery is chosen)
+* RequiredPassengerModels: List of ped model names that MUST be spawned in this vehicle (will ignore other personnel settings)
+* WantedSpawnChance: Chance to spawn when the player is wanted
+
+## ZoneJurisdiction.xml
+![ZoneJurisdiction](https://i.imgur.com/S8kcKe9.png)
+* AgencyInitials: ID from Agencies.xml
+* ZoneInternalGameName: Internal zone name given by rockstar (to see all possible use Zones.xml)
+* Priority: Agency with priority 0 for a zone with be considered the "Main Agency" in that zone (will show up on the UI next to the zone) increment by one for each agency spawn you add to the zone (ex LSSD-BC is the main agency in the Alamo Sea, however the LSSD agency can also spawn there)
+* AmbientSpawnChance: Chance to use this agency the player is not wanted
+* WantedSpawnChance: Chance to use this agency when the player is wanted
+* CanSpawnPedestrianOfficers: Allows spawning police without cars (useful for metro areas, need to turn off for rural)
+
+## CountyJurisdiction.xml
+![CountyJurisdiction](https://i.imgur.com/BWZoJv2.png)
+* AgencyInitials: ID from Agencies.xml
+* County: County created by me (to see all possible use Zones.xml)
+* Priority: Agency with priority 0 for a zone with be considered the "Main Agency" in that zone (will show up on the UI next to the zone) increment by one for each agency spawn you add to the zone (ex LSSD-ASD is the main agency in both Blain and Los Santos County)
+* AmbientSpawnChance: Chance to use this agency the player is not wanted
+* WantedSpawnChance: Chance to use this agency when the player is wanted
+* CanSpawnPedestrianOfficers: Allows spawning police without cars (useful for metro areas, need to turn off for rural)
+
+## Zones.xml
+![Zones](https://i.imgur.com/Vzo7RHS.png)
+* ZoneInternalGameName: Internal zone name given by rockstar (to see all possible use Zones.xml)
+* DisplayName: Nice name to show in the UI
+* ZoneCounty: County this zone is in (for county jurisdiction)
+* State: State this zone is in (for license plates)
+
